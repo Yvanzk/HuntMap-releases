@@ -1,0 +1,1 @@
+# HuntMap-releases
